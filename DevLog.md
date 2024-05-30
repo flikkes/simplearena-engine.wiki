@@ -1,0 +1,2 @@
+# Proper jumping sequence
+In order to see jumps that feel "realistic" in the sense of the game style one is trying to create, we need to create a proper framework around this. Set of methods is needed to execute a jump where moving and flying speed is momentarily accelerated. It should behave similar to an animation where different acceleration key points can be defined for certain parts of the jump sequence. 
